@@ -1,6 +1,4 @@
-## 水鹏云
-
-机器人模仿学习 · 计算机视觉
+## 机器人模仿学习 · 计算机视觉
 
 **[个人主页 →](https://shuipy0228-arch.github.io/portfolio/home/)** · [ALOHA 实机演示](https://shuipy0228-arch.github.io/portfolio/home/#research)
 
